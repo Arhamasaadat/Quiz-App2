@@ -21,9 +21,8 @@ function login() {
             timer: 1200,
             showConfirmButton: false
         }).then(() => {
-            window.open("quiz.html", "_blank");
+           window.location.href = "quiz.html";
         });
-
     } else {
         Swal.fire({
             title: "⚠️ Fill all fields",
